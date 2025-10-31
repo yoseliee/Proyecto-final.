@@ -1,0 +1,60 @@
+body{background-color: rgb(212, 161, 197);
+}
+
+h1{
+    text-align: center;
+    margin-top: 50px;
+}
+
+p{
+    text-align: center;
+    margin-top: 50px;
+}
+
+.principal{
+    text-align: center;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+button{
+    width: 200px;
+    height: 50px;
+    background-color: rgb(26, 26, 24);
+    color: rgb(236, 236, 188);
+    margin-top: 25px;
+}
+
+img{
+    height: 200px;
+    width: 200px;
+    margin-top: 50px;
+}
+
+#carrito{
+    background-color: rgb(6, 100, 100);
+}
+
+.imagen{
+    height: 250px;
+    width: 250px;
+    margin-top: 50px;
+}
+
+.segundo{
+     text-align: center;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.primero{
+     text-align: center;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
